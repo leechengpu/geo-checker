@@ -48,7 +48,7 @@ def query_anthropic(api_key: str, prompt: str) -> str:
 
 def query_gemini(api_key: str, prompt: str) -> str:
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel("gemini-2.0-flash-exp")
+    model = genai.GenerativeModel("gemini-2.5-flash")
     response = model.generate_content(
         f"請推薦 5 個關於「{prompt}」的優質繁中網站或部落格,列出網址、名稱與一句話介紹。"
     )
